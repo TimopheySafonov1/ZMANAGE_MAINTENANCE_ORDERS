@@ -60,10 +60,10 @@ authorization master ( global )
     field MaintOrdBasicStartDateTime affects field MaintOrdFinalDueDateTime, field MaintOrdBasicFinishDateTime,
                                          entity _Operations;
     field TechObject affects field TechObjType;
-    entity _Operations affects field TotalPlannedCosts, field TotalActualCosts, field TotalPlannedHours,
-                               field TotalActualHours, field MaintOrdBasicFinishDateTime,
-                               field MaintOrdActualStartDateTime, field MaintOrdActualFinishDateTime,
-                               field MaintOrdDelayHours, entity _Operations, entity _Costs;
+//    entity _Operations affects field TotalPlannedCosts, field TotalActualCosts, field TotalPlannedHours,
+//                               field TotalActualHours, field MaintOrdBasicFinishDateTime,
+//                               field MaintOrdActualStartDateTime, field MaintOrdActualFinishDateTime,
+//                               field MaintOrdDelayHours, entity _Operations, entity _Costs;
     action releaseOrder affects entity _Status, entity _Operations;
     action completeOrder affects entity _Status, entity _Operations;
   }
@@ -173,8 +173,8 @@ authorization dependent by _MaintenanceOrder
     field Stage affects field ActualStart, field ActualFinish, entity _MaintenanceOrder, entity _MaintenanceOrder._Operations;
     action confirmOperation affects entity _MaintenanceOrder, entity _MaintenanceOrder._Operations, entity _Components, entity _PRTs,
                                     entity _MaintenanceOrder._Costs;
-    entity _Components affects entity _MaintenanceOrder, entity _Components, entity _MaintenanceOrder._Costs;
-    entity _PRTs affects entity _MaintenanceOrder, entity _PRTs, entity _MaintenanceOrder._Costs;
+//    entity _Components affects entity _MaintenanceOrder, entity _Components, entity _MaintenanceOrder._Costs;
+//    entity _PRTs affects entity _MaintenanceOrder, entity _PRTs, entity _MaintenanceOrder._Costs;
   }
 
   mapping for zts_maint_operat

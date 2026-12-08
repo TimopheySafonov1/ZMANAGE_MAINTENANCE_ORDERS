@@ -1,21 +1,10 @@
 {
-"BASEINFO":
-{
-"FROM":
-[
-"ZTS_ORD_TYPE"
-],
-"ASSOCIATED":
-[
-"ZI_TS_MAINT_ORDER_TYPE_T"
-],
-"BASE":
-[],
-"ANNO_REF":
-[],
-"SCALAR_FUNCTION":
-[],
-"VERSION":0,
-"ANNOREF_EVALUATION_ERROR":""
-}
+  "BASEINFO": {
+    "FROM": [
+      "ZTS_ORD_TYPE"
+    ],
+    "ASSOCIATED": [
+      "ZI_TS_MAINT_ORDER_TYPE_T"
+    ]
+  }
 }

@@ -5,9 +5,9 @@
 @ObjectModel.usageType: { serviceQuality: #B, sizeCategory: #M, dataClass: #MASTER }
 @VDM.viewType: #CONSUMPTION
 @Search.searchable: true
-@OData.hierarchy.recursiveHierarchy: [{ entity.name: 'ZI_TS_TECH_OBJ_HIER' }]
+//@OData.hierarchy.recursiveHierarchy: [{ entity.name: 'ZI_TS_TECH_OBJ_HIER' }]
 @UI.presentationVariant: [{ qualifier: 'Hierarchy',
-                            recursiveHierarchyQualifier: 'ZI_TS_TECH_OBJ_HIER',
+//                            recursiveHierarchyQualifier: 'ZI_TS_TECH_OBJ_HIER',
                             initialExpansionLevel: 2,
                             visualizations: [{ type: #AS_LINEITEM }] }]
 define view entity ZC_TS_TECH_OBJ_HIER_VH
@@ -91,6 +91,3 @@ define view entity ZC_TS_TECH_OBJ_HIER_VH
       _Superior,
       _PlanningPlant
 }
-
-
-
