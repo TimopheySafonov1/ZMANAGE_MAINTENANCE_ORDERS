@@ -5,7 +5,7 @@
 (ABAP Cloud). Pozwala planistom tworzyć, planować, zwalniać i zamykać zlecenia konserwacyjne wraz z ich
 operacjami, komponentami, pomocami produkcyjnymi (PRT) i kosztami.
 
-Projekt powstał w ramach pracy inżynierskiej. Interfejs użytkownika (SAP Fiori Elements) znajduje się
+Projekt powstał w ramach przedmiotu [Projekt inżynierski](https://usosweb.vistula.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazPrzedmiot&prz_kod=OII7NP002OI). Interfejs użytkownika (SAP Fiori Elements) znajduje się
 w osobnym repozytorium:
 [ZMANAGE_MAINTENANCE_ORDERS_UI](https://github.com/TimopheySafonov1/ZMANAGE_MAINTENANCE_ORDERS_UI).
 
